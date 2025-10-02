@@ -4,3 +4,4 @@ botbuilder-schema
 python-docx
 PyMuPDF
 requests
+aiohttp
